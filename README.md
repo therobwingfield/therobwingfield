@@ -2,7 +2,7 @@
 
 **AI Systems & Security Architect · Full-Stack Developer · Founder, [TRW Labs Inc.](https://trwlabs.com)**
 
-[robwingfield.com](https://robwingfield.com) · [trwlabs.com](https://trwlabs.com) · [LinkedIn](https://www.linkedin.com/in/robwingfield) · [X](https://x.com/therobwingfield) · [rob@trwlabs.com](mailto:rob@trwlabs.com)
+[robwingfield.com](https://robwingfield.com) · [trwlabs.com](https://trwlabs.com) · [LinkedIn](https://www.linkedin.com/in/therobwingfield) · [X](https://x.com/therobwingfield) · [rob@trwlabs.com](mailto:rob@trwlabs.com)
 
 ---
 
