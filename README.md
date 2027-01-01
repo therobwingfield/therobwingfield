@@ -22,6 +22,7 @@ I architect and build **sovereign AI systems**, **security-hardened full-stack p
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | **[Halo](https://github.com/therobwingfield/Halo)** | Frameless Windows 11 screen dimmer with content-adaptive glare detection (Auto-Dim), crash-safe EDID hardware brightness recovery, and a floating clock. **[Download Portable `.exe`](https://github.com/therobwingfield/Halo/releases/latest)** | Electron · React · TypeScript · Python (DDC/CI) |
+| **[Tally](https://github.com/therobwingfield/tally)** | Self-hosted household budgeting PWA with flex & zero-based budgets, PostgreSQL multi-tenant isolation, native RFC 8291 Web Push, and an optional BYOK voice/text AI assistant. | Next.js 15 · React 19 · TypeScript · PostgreSQL · Prisma |
 
 *Most of my commercial, clinical, and operational production codebases live in private repositories—additional open-source tools and security/AI architecture showcases are being published here progressively. Deeper architecture walkthroughs are available on request via [robwingfield.com](https://robwingfield.com).*
 
